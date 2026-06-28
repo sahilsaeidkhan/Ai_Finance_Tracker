@@ -30,7 +30,7 @@ class DatabaseManager():
           
           """ INSERT INTO transactions (
           amount , category , type , date)
-          VALUES (?,?,?,?)"""
+          VALUES (?,?,?,?)""",
           ( amount , category, type , date)
 
        )
@@ -61,6 +61,9 @@ class DatabaseManager():
 
     def close_connection(self):
        self.connection.close()
+
+
+
 
 
 
